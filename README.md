@@ -69,6 +69,18 @@ Deploy application on cloud
 
 Real-time analytics dashboard
 
+# Application Screenshots
+
+ 1️⃣ User Input
+![User Input](screenshots/app_graph.png)
+
+ 2️⃣ Productivity Prediction
+![Prediction Output](screenshots/app_input&prediction.png)
+
+ 3️⃣ Sleep vs Productivity Graph
+![Graph Output](screenshots/app_past_data.png)
+
+
 # Author
 
 Prathmesh Vijay Pawar
